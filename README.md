@@ -103,5 +103,5 @@ Run all cells top to bottom. Charts are saved automatically as PNG files.
 
 ---
 
-*Praneeth Sholapur · Data & Business Analyst · California, USA*  
-*[LinkedIn](https://linkedin.com/in/praneeth-sholapur-1b89062a3) · [Portfolio](https://praneeth7-bot.github.io)*
+*Praneeth Sholapur · Data Engineer · California, USA*  
+*[LinkedIn](https://linkedin.com/in/praneeth-sholapur) · [Portfolio](https://praneeth-sholapur.github.io)*
